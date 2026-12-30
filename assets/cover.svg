@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="408" viewBox="0 0 1120 408" font-family="DejaVu Sans, sans-serif">
+<defs>
+<radialGradient id="halo"><stop stop-color="#13515b"/><stop offset="1" stop-color="#0b0e18"/></radialGradient>
+<linearGradient id="panel" x2="0.8" y2="1"><stop stop-color="#262d45"/><stop offset="1" stop-color="#101421"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ffffff" opacity=".14"/></pattern>
+</defs>
+<rect x="0" y="0" width="1120" height="408" rx="0" fill="#0b0e18" stroke="none" stroke-width="1"/>
+<ellipse cx="858" cy="205" rx="520" ry="420" fill="url(#halo)"/><rect x="488" y="0" width="632" height="408" rx="0" fill="url(#grid)" stroke="none" stroke-width="1"/>
+<rect x="55" y="51" width="36" height="36" rx="10" fill="#7fe0bf" stroke="none" stroke-width="1"/>
+<path d="M64 69L70 75L82 62" stroke="#15162a" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="107" y="75" font-size="16" fill="#7fe0bf" font-weight="700" letter-spacing="2" font-family="DejaVu Sans Mono, monospace">LOCAL TRANSFER  /  01</text>
+<text x="48" y="196" font-size="119" fill="#fafbff" font-weight="700" letter-spacing="-6">Syncow</text>
+<text x="56" y="260" font-size="32" fill="#7fe0bf" font-weight="700" letter-spacing="-0.9">С ПК на телефон.</text>
+<text x="56" y="302" font-size="32" fill="#7fe0bf" font-weight="700" letter-spacing="-0.9">И обратно.</text>
+<text x="57" y="364" font-size="18" fill="#b3bdd2" font-weight="400" letter-spacing="1.3" font-family="DejaVu Sans Mono, monospace">LINUX   /   WINDOWS   /   ANDROID</text>
+<g transform="translate(575 55) rotate(-4 209 130)">
+<rect x="0" y="0" width="418" height="265" rx="17" fill="url(#panel)" stroke="#677493" stroke-width="1.5"/>
+<path d="M1 43H417" stroke="#444d66" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="22" cy="22" r="4.6" fill="#ffc48f"/>
+<circle cx="39" cy="22" r="4.6" fill="#b5a2ff"/>
+<circle cx="56" cy="22" r="4.6" fill="#7fe0bf"/>
+<text x="155" y="28" font-size="16" fill="#e3e8fb" font-weight="700" letter-spacing="0">Syncow</text>
+<rect x="26" y="73" width="222" height="70" rx="10" fill="#151b2d" stroke="#444e68" stroke-width="1"/>
+<path d="M46 96H74M46 105H69M46 114H62" stroke="#7fe0bf" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="94" y="115" font-size="21" fill="#f4f7ff" font-weight="600" letter-spacing="0">Текст</text>
+<rect x="26" y="159" width="222" height="70" rx="10" fill="#151b2d" stroke="#444e68" stroke-width="1"/>
+<path d="M47 181H61L71 191V208H47ZM61 181V192H71" stroke="#ffc48f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="94" y="201" font-size="21" fill="#f4f7ff" font-weight="600" letter-spacing="0">Файл</text>
+</g>
+<g transform="translate(900 66) rotate(7 80 150)">
+<rect x="0" y="0" width="165" height="304" rx="27" fill="#0d101c" stroke="#909bb6" stroke-width="2"/>
+<rect x="7" y="7" width="151" height="290" rx="21" fill="url(#panel)" stroke="none" stroke-width="1"/>
+<rect x="59" y="15" width="47" height="7" rx="4" fill="#0c101b" stroke="none" stroke-width="1"/>
+<text x="37" y="76" font-size="21" fill="#f9faff" font-weight="700" letter-spacing="-0.6">Syncow</text>
+<circle cx="82" cy="149" r="40" fill="#7fe0bf"/>
+<path d="M64 149L77 162L101 135" stroke="#111827" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="44" y="231" font-size="18" fill="#7fe0bf" font-weight="700" letter-spacing="0">Готово</text>
+<rect x="57" y="282" width="50" height="4" rx="2" fill="#a6adc0" stroke="none" stroke-width="1"/>
+</g>
+<rect x="775" y="158" width="153" height="83" rx="41" fill="#0b1020" stroke="#5b7994" stroke-width="2"/>
+<path d="M805 186H896L883 174M896 186L883 198" stroke="#7fe0bf" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M896 214H805L818 202M805 214L818 226" stroke="#85c9ff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+</svg>
