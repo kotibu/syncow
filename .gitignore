@@ -1,0 +1,15 @@
+sdk/
+generated/
+classes/
+dex/
+*.jar
+*.zip
+*.apk
+*.exe
+*.idsig
+*.p12
+signing-password.txt
+dist/
+build/
+__pycache__/
+*.spec
